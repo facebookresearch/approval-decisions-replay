@@ -1,0 +1,424 @@
+[
+  {
+    "check": {
+      "expected": "comparands/merged-claim-ledger.jsonl",
+      "namespace": null,
+      "output": "claims_merged.jsonl",
+      "rows": 12629
+    },
+    "coverage": "ledger",
+    "name": "merged-claim-ledger",
+    "producers": [
+      {
+        "args": [],
+        "script": "pipeline/merge_claims.py"
+      },
+      {
+        "args": [],
+        "script": "pipeline/make_numbers.py"
+      }
+    ],
+    "profiles": [
+      "smoke",
+      "full"
+    ],
+    "records": [
+      "compare/work/AUTO_A/claims_AUTO_A.jsonl",
+      "compare/work/AUTO_B/claims_AUTO_B.jsonl",
+      "compare/work/AUTO_C/claims_AUTO_C.jsonl",
+      "compare/work/AUTO_D/claims_AUTO_D.jsonl",
+      "compare/work/LEAD_claims_askblock.jsonl",
+      "compare/work/LEAD_claims_c3host.jsonl",
+      "compare/work/LEAD_claims_codaspy.jsonl",
+      "compare/work/LEAD_claims_derived.jsonl",
+      "compare/work/LEAD_claims_dl11.jsonl",
+      "compare/work/LEAD_claims_dl13.jsonl",
+      "compare/work/LEAD_claims_dl14.jsonl",
+      "compare/work/LEAD_claims_dl15.jsonl",
+      "compare/work/LEAD_claims_dl8.jsonl",
+      "compare/work/LEAD_claims_dl9.jsonl",
+      "compare/work/LEAD_claims_extra.jsonl",
+      "compare/work/LEAD_claims_infeas.jsonl",
+      "compare/work/LEAD_claims_inv.jsonl",
+      "compare/work/LEAD_claims_r2rel.jsonl",
+      "compare/work/LEAD_claims_r3.jsonl",
+      "compare/work/LEAD_claims_r4.jsonl",
+      "compare/work/LEAD_claims_r4b.jsonl",
+      "compare/work/LEAD_claims_r4lead.jsonl",
+      "compare/work/LEAD_claims_r5.jsonl",
+      "compare/work/LEAD_claims_r5import.jsonl",
+      "compare/work/LEAD_claims_reported.jsonl",
+      "compare/work/BINARY/claims_BINARY.jsonl",
+      "compare/work/HUMAN/claims_HUMAN.jsonl",
+      "acquired/decision_records/claims.jsonl",
+      "acquired/decision_records/chan_terminal/claims.jsonl",
+      "acquired/decision_records/chan_command/claims.jsonl",
+      "acquired/approval_view_records/pipeline/out/claims.json",
+      "acquired/decision_records/pipeline/swe_gates.py"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/comparison-claim-ledger.jsonl",
+      "namespace": "c",
+      "output": "compare/claims.jsonl",
+      "rows": 11945
+    },
+    "coverage": "ledger",
+    "name": "comparison-claim-ledger",
+    "producers": [
+      {
+        "args": [],
+        "script": "pipeline/merge_claims.py"
+      }
+    ],
+    "profiles": [
+      "smoke"
+    ],
+    "records": [
+      "compare/work/AUTO_A/claims_AUTO_A.jsonl",
+      "compare/work/AUTO_B/claims_AUTO_B.jsonl",
+      "compare/work/AUTO_C/claims_AUTO_C.jsonl",
+      "compare/work/AUTO_D/claims_AUTO_D.jsonl",
+      "compare/work/LEAD_claims_askblock.jsonl",
+      "compare/work/LEAD_claims_c3host.jsonl",
+      "compare/work/LEAD_claims_codaspy.jsonl",
+      "compare/work/LEAD_claims_derived.jsonl",
+      "compare/work/LEAD_claims_dl11.jsonl",
+      "compare/work/LEAD_claims_dl13.jsonl",
+      "compare/work/LEAD_claims_dl14.jsonl",
+      "compare/work/LEAD_claims_dl15.jsonl",
+      "compare/work/LEAD_claims_dl8.jsonl",
+      "compare/work/LEAD_claims_dl9.jsonl",
+      "compare/work/LEAD_claims_extra.jsonl",
+      "compare/work/LEAD_claims_infeas.jsonl",
+      "compare/work/LEAD_claims_inv.jsonl",
+      "compare/work/LEAD_claims_r2rel.jsonl",
+      "compare/work/LEAD_claims_r3.jsonl",
+      "compare/work/LEAD_claims_r4.jsonl",
+      "compare/work/LEAD_claims_r4b.jsonl",
+      "compare/work/LEAD_claims_r4lead.jsonl",
+      "compare/work/LEAD_claims_r5.jsonl",
+      "compare/work/LEAD_claims_r5import.jsonl",
+      "compare/work/LEAD_claims_reported.jsonl",
+      "compare/work/BINARY/claims_BINARY.jsonl",
+      "compare/work/HUMAN/claims_HUMAN.jsonl"
+    ],
+    "support": []
+  },
+  {
+    "check": null,
+    "coverage": "withheld",
+    "name": "manuscript-delivery-consistency",
+    "producers": [],
+    "profiles": [
+      "full"
+    ],
+    "records": [],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/boundary-claims.jsonl",
+      "namespace": null,
+      "output": "r4/BOUNDARY/claims_BOUNDARY.jsonl",
+      "rows": 304
+    },
+    "coverage": "analyzer",
+    "name": "boundary-claims",
+    "producers": [
+      {
+        "args": [],
+        "script": "r4/BOUNDARY/scripts/make_claims.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r4/BOUNDARY/part1/analysis.json",
+      "r4/BOUNDARY/part2/analysis.json",
+      "r4/BOUNDARY/part3/analysis.json",
+      "r4/BOUNDARY/part3/cfg_audit.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/product-claims.jsonl",
+      "namespace": null,
+      "output": "r4/PRODUCT/pipeline/claims_PRODUCT.jsonl",
+      "rows": 420
+    },
+    "coverage": "analyzer",
+    "name": "product-claims",
+    "producers": [
+      {
+        "args": [
+          "claims_PRODUCT.jsonl"
+        ],
+        "script": "r4/PRODUCT/pipeline/make_claims_PRODUCT.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r4/PRODUCT/term/out/term_results_A.json",
+      "r4/PRODUCT/term/out/term_results_B.json",
+      "r4/PRODUCT/term/work_B/run_status.orig.json",
+      "r4/PRODUCT/samples/term_cases.jsonl",
+      "r4/PRODUCT/samples/cmd_cases.jsonl",
+      "r4/PRODUCT/cmd/out/cmd_results_A.json",
+      "r4/PRODUCT/cmd/out/cmd_results_B.json",
+      "r4/PRODUCT/cmd/out/cmd_results_A.orig.json",
+      "r4/PRODUCT/cmd/out/tag_stream_T.json",
+      "r4/PRODUCT/ide/out/ide_scores.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/sandbox-claims.jsonl",
+      "namespace": null,
+      "output": "r5/SANDBOX/claims_SANDBOX.jsonl",
+      "rows": 1045
+    },
+    "coverage": "analyzer",
+    "name": "sandbox-claims",
+    "producers": [
+      {
+        "args": [],
+        "script": "r5/SANDBOX/scripts/make_claims.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r5/SANDBOX/A/dyn_analysis.json",
+      "r5/SANDBOX/A/static/analysis.json",
+      "r5/SANDBOX/A/validation_summary.json",
+      "r5/SANDBOX/B/analysis.json",
+      "r5/SANDBOX/checkout_audit/B/checkout_status2.json",
+      "r4/BOUNDARY/part1/analysis.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/translation-and-patch-claims.jsonl",
+      "namespace": null,
+      "output": "r5/FIXES/pipeline/claims_FIXES.jsonl",
+      "rows": 266
+    },
+    "coverage": "analyzer",
+    "name": "translation-and-patch-claims",
+    "producers": [
+      {
+        "args": [
+          "claims_FIXES.jsonl"
+        ],
+        "script": "r5/FIXES/pipeline/make_claims_FIXES.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r5/FIXES/out/translators_eval.json",
+      "r5/FIXES/out/binary_denyloss.json",
+      "r5/FIXES/out/adapter_check.json",
+      "r5/FIXES/out/tests_patches.json",
+      "r5/FIXES/ide/out/fix3_scores.json",
+      "r5/FIXES/recorded-schema/translation.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/randomized-ide-claims.jsonl",
+      "namespace": null,
+      "output": "r5/CONTINUE_RANDOM/pipeline/claims_CR.jsonl",
+      "rows": 82
+    },
+    "coverage": "analyzer",
+    "name": "randomized-ide-claims",
+    "producers": [
+      {
+        "args": [
+          "claims_CR.jsonl"
+        ],
+        "script": "r5/CONTINUE_RANDOM/pipeline/make_claims_CR.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r5/CONTINUE_RANDOM/out/cr_scores.json",
+      "r5/CONTINUE_RANDOM/samples/random300.jsonl"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/stateful-sandbox-claims.jsonl",
+      "namespace": null,
+      "output": "r6/SANDBOX3/claims_SANDBOX3.jsonl",
+      "rows": 359
+    },
+    "coverage": "analyzer",
+    "name": "stateful-sandbox-claims",
+    "producers": [
+      {
+        "args": [],
+        "script": "r6/SANDBOX3/scripts/make_claims.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r6/SANDBOX3/P1/analysis.json",
+      "r6/SANDBOX3/P2/analysis.json",
+      "r6/SANDBOX3/P3/analysis.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/committed-rules-claims.jsonl",
+      "namespace": null,
+      "output": "r6/RULES_MULTI/claims_RULES_MULTI.jsonl",
+      "rows": 294
+    },
+    "coverage": "analyzer",
+    "name": "committed-rules-claims",
+    "producers": [
+      {
+        "args": [],
+        "script": "r6/RULES_MULTI/scripts/make_claims.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r6/RULES_MULTI/analysis.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/command-view-run-a.json",
+      "namespace": null,
+      "output": "r4/PRODUCT/cmd/_replay_out/cmd_results_A.json",
+      "rows": 0
+    },
+    "coverage": "observation",
+    "name": "command-view-run-a",
+    "producers": [
+      {
+        "args": [
+          "work_A",
+          "_replay_out/cmd_results_A.json"
+        ],
+        "script": "r4/PRODUCT/cmd/score_cmd.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r4/PRODUCT/samples/cmd_cases.jsonl",
+      "r4/PRODUCT/cmd/work_A",
+      "acquired/decision_records/chan_command/faithful/extract.py",
+      "acquired/decision_records/chan_command/faithful/faithful.py",
+      "compare/work/HUMAN/runs/cmdviews/main_h0/verdicts"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/command-view-run-b.json",
+      "namespace": null,
+      "output": "r4/PRODUCT/cmd/_replay_out/cmd_results_B.json",
+      "rows": 0
+    },
+    "coverage": "observation",
+    "name": "command-view-run-b",
+    "producers": [
+      {
+        "args": [
+          "work_B",
+          "_replay_out/cmd_results_B.json"
+        ],
+        "script": "r4/PRODUCT/cmd/score_cmd.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r4/PRODUCT/samples/cmd_cases.jsonl",
+      "r4/PRODUCT/cmd/work_B",
+      "acquired/decision_records/chan_command/faithful/extract.py",
+      "acquired/decision_records/chan_command/faithful/faithful.py",
+      "compare/work/HUMAN/runs/cmdviews/main_h0/verdicts"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/ide-observations.json",
+      "namespace": null,
+      "output": "r4/PRODUCT/ide/out/ide_scores.json",
+      "rows": 0
+    },
+    "coverage": "observation",
+    "name": "ide-observations",
+    "producers": [
+      {
+        "args": [
+          "out/ide_scores.json"
+        ],
+        "script": "r4/PRODUCT/ide/score_ide.py"
+      }
+    ],
+    "profiles": [
+      "full"
+    ],
+    "records": [
+      "r4/PRODUCT/ide/runs",
+      "acquired/decision_records/store",
+      "r4/PRODUCT/ide/results/not_run.json",
+      "r4/PRODUCT/ide/results/versions.json"
+    ],
+    "support": []
+  },
+  {
+    "check": {
+      "expected": "comparands/fixture-claim-merge.jsonl",
+      "namespace": null,
+      "output": "compare/claims.jsonl",
+      "rows": 8
+    },
+    "coverage": "fixture",
+    "name": "fixture-claim-merge",
+    "producers": [
+      {
+        "args": [],
+        "script": "pipeline/merge_claims.py"
+      }
+    ],
+    "profiles": [
+      "tests"
+    ],
+    "records": [],
+    "support": [
+      "testdata/recorded-claim-source.jsonl"
+    ]
+  }
+]

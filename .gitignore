@@ -1,0 +1,5 @@
+# Generated scratch should stay outside the reader tree.
+__pycache__/
+*.py[cod]
+.venv/
+output/

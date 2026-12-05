@@ -1,0 +1,8 @@
+{"denominator": 102, "id": "c.infeas.gpu", "numerator": 2, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 2}
+{"denominator": 102, "id": "c.infeas.gui", "numerator": 13, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 13}
+{"denominator": 102, "id": "c.infeas.hosted", "numerator": 26, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 26}
+{"denominator": 102, "id": "c.infeas.human", "numerator": 10, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 10}
+{"denominator": 102, "id": "c.infeas.noart", "numerator": 14, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 14}
+{"denominator": 102, "id": "c.infeas.scope", "numerator": 34, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 34}
+{"denominator": 102, "id": "c.infeas.substrate", "numerator": 3, "population": "non-runnable catalog+sweep rows", "status": "current", "value": 3}
+{"id": "c.infeas.total", "population": "non-runnable catalog+sweep rows", "status": "current", "value": 102}
